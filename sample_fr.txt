@@ -1,0 +1,3 @@
+L'intelligence artificielle transforme aujourd'hui le traitement automatique des langues (TAL).
+En 2026, l'analyse de texte avec Python et les expressions régulières (RegEx) reste essentielle!
+Natural Language Processing (NLP) helps clean data, analyze text, and build linguistic corpora.
